@@ -44,3 +44,9 @@ upstream        https://<span></span>github.com/avrlon/project-fanum.git (push)
 7. Push changes (`git push origin "branch-name"` if the branch exists or `git push -u origin "branch-name"` if the branch is new)
 
 8. Go to your fork of the project and create a pull request, add a description and heading, add tags and assigned it to someone for code review
+
+### Guidelines
+* Never push to upstream
+* Always pull from upstream master
+* Your commit messages should describe the functionality that peace of code is adding
+* Always make a new branch when starting to work on a new feature
