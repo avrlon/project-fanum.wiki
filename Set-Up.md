@@ -20,7 +20,10 @@ Verify that the set up is complete by typing `git remote -v`. You should see a s
 
 `
 origin         https://github.com/your-user-name/project-fanum.git (fetch)
+
 origin          https://github.com/your-user-name/project-fanum.git (push)
+
 upstream        https://github.com/avrlon/project-fanum.git (fetch)
+
 upstream        https://github.com/avrlon/project-fanum.git (push)
 `
