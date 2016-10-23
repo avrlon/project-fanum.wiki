@@ -19,6 +19,9 @@ Add the main repository of the project which you should use **only to pull from*
 Verify that the set up is complete by typing `git remote -v`. You should see a short list showing your two repositories 
 
 `origin  https://github.com/your-user-name/project-fanum.git (fetch)
+
 origin  https://github.com/your-user-name/project-fanum.git (push)
+
 upstream        https://github.com/avrlon/project-fanum.git (fetch)
+
 upstream        https://github.com/avrlon/project-fanum.git (push)`
