@@ -18,10 +18,29 @@ Add the main repository of the project which you should use **only to pull from*
 
 Verify that the set up is complete by typing `git remote -v`. You should see a short list showing your two repositories 
 
-origin          https://github.com/your-user-name/project-fanum.git (fetch)
+origin          https://<span></span>github.com/your-user-name/project-fanum.git (fetch)
 
-origin          https://github.com/your-user-name/project-fanum.git (push)
+origin          https://<span></span>github.com/your-user-name/project-fanum.git (push)
 
-upstream        https://github.com/avrlon/project-fanum.git (fetch)
+upstream        https://<span></span>github.com/avrlon/project-fanum.git (fetch)
 
-upstream        https://github.com/avrlon/project-fanum.git (push)
+upstream        https://<span></span>github.com/avrlon/project-fanum.git (push)
+
+### Doing work
+
+
+1. Go to your master branch (`git checkout master`)
+
+2. Pull the latest changes from the main repo (`git pull upstream master`)
+
+3. Create new branch based on master (`git checkout -b "name-of-the-feature-you-are-working-on"`)
+
+4. Do your changes
+
+5. Add the files you want to commit (`git add .` if you want to commit everything or `git add "file-name", "file-name"` if you want to add specific files)
+
+6. Commit your changes (`git commit -m "the message for that commit"`)
+
+7. Push changes (`git push origin "branch-name"` if the branch exists or `git push -u origin "branch-name"` if the branch is new)
+
+8. Go to your fork of the project and create a pull request, add a description and heading, add tags and assigned it to someone for code review
