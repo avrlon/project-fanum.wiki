@@ -12,7 +12,7 @@ Follow the video https://www.youtube.com/watch?v=J_Clau1bYco using the url in yo
 
 **Step 3**
 
-Add the main remote of the project which you should use to only pull form with the command `git remote add upstream https://github.com/avrlon/project-fanum.git`
+Add the main repository of the project which you should use **only to pull from** with the command `git remote add upstream https://github.com/avrlon/project-fanum.git`
 
 **Step 4**
 
